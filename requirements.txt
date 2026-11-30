@@ -1,0 +1,17 @@
+langchain>=1.2.0
+langchain-core>=1.2.5
+langchain-community
+langchain-classic
+langchain-google-genai
+langsmith
+tavily-python
+python-dotenv
+certifi
+requests>=2.31.0
+streamlit
+
+#web Scraping
+beautifulsoup4>=4.12.0
+readability-lxml
+trafilatura
+lxml>=5.0.0
